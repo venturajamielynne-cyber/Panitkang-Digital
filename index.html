@@ -1,0 +1,238 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Panitikan Digital</title>
+
+<style>
+body {
+    margin: 0;
+    font-family: 'Segoe UI', sans-serif;
+    background: #eaeaea;
+}
+
+.grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
+    padding: 20px;
+}
+
+/* CARD STYLE */
+.card {
+    border-radius: 15px;
+    padding: 25px;
+    background: white;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+}
+
+/* COLORS */
+.blue { background: #eaf3ff; }
+.purple { background: #f5ebff; }
+.orange { background: #fff1e6; }
+
+/* TEXT */
+.title {
+    font-size: 40px;
+    font-weight: bold;
+    color: #0b3c78;
+}
+
+.subtitle {
+    font-size: 18px;
+    color: #6a1b9a;
+    margin-bottom: 15px;
+}
+
+.badge {
+    display: inline-block;
+    background: #0b3c78;
+    color: white;
+    padding: 6px 12px;
+    border-radius: 8px;
+    font-size: 12px;
+    margin-bottom: 10px;
+}
+
+.highlight {
+    background: #ffd54f;
+    padding: 5px 10px;
+    border-radius: 5px;
+}
+
+ul {
+    padding-left: 20px;
+}
+
+.phone {
+    border: 3px solid black;
+    border-radius: 20px;
+    padding: 15px;
+    text-align: center;
+    margin-top: 15px;
+    background: white;
+}
+
+/* FLEX */
+.row {
+    display: flex;
+    gap: 10px;
+    margin-top: 10px;
+}
+
+.box {
+    flex: 1;
+    background: white;
+    padding: 10px;
+    border-radius: 10px;
+    text-align: center;
+}
+
+.footer {
+    margin-top: 15px;
+    font-weight: bold;
+}
+
+/* MOBILE */
+@media(max-width: 768px){
+    .grid {
+        grid-template-columns: 1fr;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<div class="grid">
+
+<!-- CARD 1 -->
+<div class="card">
+    <div class="badge">PARA SA LAHAT</div>
+
+    <div class="title">PANITIKAN</div>
+    <div class="subtitle">SA DIGITAL NA PANAHON</div>
+
+    <p class="highlight">Matuto. Maunawaan. Magpahayag.</p>
+
+    <h4>ALAM MO BA?</h4>
+    <ul>
+        <li>Mas nagiging interesado ang estudyante</li>
+        <li>Nakakatulong sa pag-unawa ng panitikan</li>
+    </ul>
+
+    <h4>NGUNIT MAY HAMON:</h4>
+    <ul>
+        <li>Kakulangan sa teknikal na kasanayan</li>
+        <li>Limitadong access</li>
+        <li>Kailangan ng gabay</li>
+    </ul>
+
+    <div class="phone">
+        Ang social media ay hindi lang libangan—kasangkapan din sa pagkatuto.
+    </div>
+
+    <div class="footer">
+        Gamitin ang teknolohiya sa tama.
+    </div>
+</div>
+
+<!-- CARD 2 -->
+<div class="card blue">
+    <div class="badge">PARA SA MGA GURO</div>
+
+    <h2>GURO SA MAKABAGONG PANAHON</h2>
+
+    <p>
+        Ang digital platforms ay makapangyarihang kasangkapan
+        sa makabuluhang pagtuturo.
+    </p>
+
+    <div class="row">
+        <div class="box">TikTok<br><small>Maikling paliwanag</small></div>
+        <div class="box">YouTube<br><small>Lecture & visual</small></div>
+        <div class="box">Facebook<br><small>Diskusyon</small></div>
+    </div>
+
+    <div class="footer">
+        Nakakatulong sa motibasyon ng estudyante.
+    </div>
+</div>
+
+<!-- CARD 3 -->
+<div class="card purple">
+    <div class="badge">PARA SA MGA ESTUDYANTE</div>
+
+    <h2>SCROLL SMART</h2>
+
+    <p>Hindi lang pang-entertainment ang social media!</p>
+
+    <ul>
+        <li>Matuto ng Panitikan</li>
+        <li>Maunawaan ang akda</li>
+        <li>Magpahayag</li>
+        <li>Maging malikhain</li>
+    </ul>
+
+    <div class="phone">
+        Ang teknolohiya ay nasa kamay mo—gamitin sa tama.
+    </div>
+
+    <div class="footer">
+        Ikaw ang bagong henerasyon.
+    </div>
+</div>
+
+<!-- CARD 4 -->
+<div class="card orange">
+    <div class="badge">PARA SA KOMUNIDAD</div>
+
+    <h2>EDUKASYON + TEKNOLOHIYA</h2>
+    <h3>= MAS MALIWANAG NA KINABUKASAN</h3>
+
+    <p>
+        Malaki ang potensyal ng digital platforms
+        sa edukasyon at panitikan.
+    </p>
+
+    <h4>NGUNIT KAILANGAN:</h4>
+    <ul>
+        <li>Pagsasanay</li>
+        <li>Tamang paggamit</li>
+        <li>Suporta</li>
+        <li>Pakikiisa</li>
+    </ul>
+
+    <div class="footer">
+        Sama-sama para sa makabuluhang edukasyon.
+    </div>
+</div>
+
+</div>
+
+</body>
+</html><h3>Panorin ang mga Video (Scan QR Code)</h3>
+
+<div style="display:flex; gap:20px; flex-wrap:wrap;">
+
+    <div style="text-align:center;">
+        <img src="https://api.qrserver.com/v1/create-qr-code/?size=150x150&data=https://www.facebook.com/watch/?v=318208943520569" alt="QR1">
+        <p>Video 1</p>
+    </div>
+
+    <div style="text-align:center;">
+        <img src="https://api.qrserver.com/v1/create-qr-code/?size=150x150&data=https://www.facebook.com/watch/?v=234670052056512" alt="QR2">
+        <p>Video 2</p>
+    </div>
+
+    <div style="text-align:center;">
+        <img src="https://api.qrserver.com/v1/create-qr-code/?size=150x150&data=https://www.facebook.com/watch/?v=206370238094827" alt="QR3">
+        <p>Video 3</p>
+    </div>
+
+    <div style="text-align:center;">
+        <img src="https://api.qrserver.com/v1/create-qr-code/?size=150x150&data=https://www.facebook.com/reel/311119697207235" alt="QR4">
+        <p>Video 4</p>
+    </div>
+
+</div>
